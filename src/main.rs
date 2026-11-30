@@ -11,7 +11,6 @@ use std::{
     time::Duration,
 };
 
-use chrono::Local;
 use const_format::formatcp;
 use ical::{
     IcalParser,
@@ -22,6 +21,7 @@ use ical::{
     },
     property::Property,
 };
+use jiff::ZonedDateTime;
 use regex::{Regex, RegexBuilder};
 use reqwest::{StatusCode, blocking::Client};
 use tracing::{debug, subscriber::set_global_default};
@@ -540,7 +540,7 @@ fn main() -> Result<()> {
 </footer>
 </body>
 </html>",
-        Local::now().format("%d.%m.%Y %H:%M:%S")
+        ZonedDateTime::now().strftime("%d.%m.%Y %H:%M:%S")
     )?;
 
     info!(

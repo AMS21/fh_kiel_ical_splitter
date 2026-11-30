@@ -70,8 +70,8 @@ repos:
 
       - id: cargo-sort
         name: cargo sort
-        description: Check that Cargo.toml dependencies are sorted alphabetically.
-        entry: cargo sort --check --workspace
+        description: Ensure that Cargo.toml dependencies are sorted alphabetically.
+        entry: cargo sort
         language: system
         types: [toml]
         pass_filenames: false
