@@ -53,4 +53,4 @@ jobs:
           tool: cargo-sort
 
       - name: Sort Cargo.toml
-        run: cargo sort --workspace --check
+        run: cargo sort --check
